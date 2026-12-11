@@ -8,8 +8,8 @@ BOT_TOKEN = "YOUR_BOT_TOKEN_HERE"
 
 # Admin User IDs (can use multiple commands)
 ADMIN_USER_IDs = [
-    6233703198,  # Developer
-    926422038    # Suzana
+    ,  # Developer
+        # Suzana
 ]
 
 # MySQL Database Configuration
@@ -25,7 +25,7 @@ SUBSCRIPTION_DURATION_DAYS = 30  # How long subscription lasts
 REMINDER_DAYS_BEFORE = 3  # Remind X days before expiration
 
 # Expected payment receiver name (for invoice verification)
-EXPECTED_RECEIVER = "firasraslan"
+EXPECTED_RECEIVER = " "
 
 # Google Calendar API Credentials
 # Path to your Google service account credentials JSON file
